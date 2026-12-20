@@ -1,0 +1,13 @@
+{
+  "transport": "HTTP / Uvicorn",
+  "requests": 12,
+  "predict_requests": 6,
+  "invalid": 3,
+  "errors_5xx": 0,
+  "median_latency_ms_200_predict": 1.538,
+  "release_sequence": [
+    "baseline-41a6ebecab834a35893fe8c9bb4ca251",
+    "candidate-ba2ebefcc982471d86c55608cd72217b",
+    "baseline-41a6ebecab834a35893fe8c9bb4ca251"
+  ]
+}

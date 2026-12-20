@@ -1,0 +1,50 @@
+[
+  {
+    "run_id": "manual__2025-01-02T00:00:00+00:00",
+    "execution_date": "2025-01-02 00:00:00.000000",
+    "state": "success",
+    "tasks": {
+      "evaluate": "success",
+      "prepare": "success",
+      "publish": "success",
+      "validate": "success"
+    },
+    "variant": "candidate",
+    "accuracy": 0.8333333333333334,
+    "mlflow_run": "35e253268da7424986d5be5fe0f8904c",
+    "eval_sha256": "ec1415eb2b791542aadb1bd01a06977ccd4e4d936dd5f011cda04e9791d1177d",
+    "published": true
+  },
+  {
+    "run_id": "manual__2025-01-03T00:00:00+00:00",
+    "execution_date": "2025-01-03 00:00:00.000000",
+    "state": "failed",
+    "tasks": {
+      "evaluate": "success",
+      "prepare": "success",
+      "publish": "upstream_failed",
+      "validate": "failed"
+    },
+    "variant": "rejected",
+    "accuracy": 0.3333333333333333,
+    "mlflow_run": "8698c45758ee4288a4e38079e5ff956c",
+    "eval_sha256": "ec1415eb2b791542aadb1bd01a06977ccd4e4d936dd5f011cda04e9791d1177d",
+    "published": false
+  },
+  {
+    "run_id": "manual__2025-01-04T00:00:00+00:00",
+    "execution_date": "2025-01-04 00:00:00.000000",
+    "state": "success",
+    "tasks": {
+      "evaluate": "success",
+      "prepare": "success",
+      "publish": "success",
+      "validate": "success"
+    },
+    "variant": "candidate",
+    "accuracy": 0.8333333333333334,
+    "mlflow_run": "81a8711082d049ca8132f1ef5ef601e3",
+    "eval_sha256": "ec1415eb2b791542aadb1bd01a06977ccd4e4d936dd5f011cda04e9791d1177d",
+    "published": true
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "dag_run": "manual__2025-02-01T00:00:00+00:00",
+    "state": "success",
+    "tasks": {
+      "evaluate": "success",
+      "prepare": "success",
+      "publish": "success",
+      "validate": "success"
+    },
+    "variant": "complaint",
+    "mlflow_run": "36a2e0fbe2c84bd9acfb3f2ab236a406",
+    "accuracy": 0.9444444444444444,
+    "eval_sha256": "6244c5bc9de63cde1cbf1bad989337c07f45a2d30deaa997c65e65e9e9b4eb52",
+    "published": true
+  },
+  {
+    "dag_run": "manual__2025-02-02T00:00:00+00:00",
+    "state": "failed",
+    "tasks": {
+      "evaluate": "success",
+      "prepare": "success",
+      "publish": "upstream_failed",
+      "validate": "failed"
+    },
+    "variant": "rejected",
+    "mlflow_run": "89b906c8e010449c87bf01564e2c7580",
+    "accuracy": 0.3333333333333333,
+    "eval_sha256": "6244c5bc9de63cde1cbf1bad989337c07f45a2d30deaa997c65e65e9e9b4eb52",
+    "published": false
+  },
+  {
+    "dag_run": "manual__2025-02-03T00:00:00+00:00",
+    "state": "success",
+    "tasks": {
+      "evaluate": "success",
+      "prepare": "success",
+      "publish": "success",
+      "validate": "success"
+    },
+    "variant": "complaint",
+    "mlflow_run": "4bcf1551b1104f09bef30cec32d87e6d",
+    "accuracy": 0.9444444444444444,
+    "eval_sha256": "6244c5bc9de63cde1cbf1bad989337c07f45a2d30deaa997c65e65e9e9b4eb52",
+    "published": true
+  }
+]

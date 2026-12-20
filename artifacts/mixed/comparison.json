@@ -1,0 +1,50 @@
+{
+  "demo_text": "Курьер доставил вчера заказ, но я увидел что деньги списались дважды!",
+  "demo_expected": "payment",
+  "candidate": {
+    "version": "candidate-6db1d400a124472a94aaed72621bb9c3",
+    "variant": "candidate",
+    "model_sha256": "41d4ad6e73d4379704b0662a7c0fd954add5273846223ed1fed1a7706a652446",
+    "git_commit": "508c2f948bf9aaf79f1e05a7e1e1ca5c16b95fe9",
+    "train_sha256": "53cfbdc1b381bf03d3a8dfb63bc2db1935cfc26fbcaea5303f2b660359a24496",
+    "eval_sha256": "6244c5bc9de63cde1cbf1bad989337c07f45a2d30deaa997c65e65e9e9b4eb52",
+    "run_id": "6db1d400a124472a94aaed72621bb9c3",
+    "registry_version": 7,
+    "accuracy": 0.8888888888888888,
+    "macro_f1": 0.8885003885003885,
+    "by_category": {
+      "ordinary": {
+        "correct": 9,
+        "total": 9
+      },
+      "mixed": {
+        "correct": 7,
+        "total": 9
+      }
+    },
+    "demo_prediction": "delivery"
+  },
+  "complaint": {
+    "version": "complaint-c01d8c8d681046449a1e8c89de8fe657",
+    "variant": "complaint",
+    "model_sha256": "ce2de71fc258d107e3f6d3828cf5d437036598969bcf4629109c63b0410c6638",
+    "git_commit": "508c2f948bf9aaf79f1e05a7e1e1ca5c16b95fe9",
+    "train_sha256": "53cfbdc1b381bf03d3a8dfb63bc2db1935cfc26fbcaea5303f2b660359a24496",
+    "eval_sha256": "6244c5bc9de63cde1cbf1bad989337c07f45a2d30deaa997c65e65e9e9b4eb52",
+    "run_id": "c01d8c8d681046449a1e8c89de8fe657",
+    "registry_version": 8,
+    "accuracy": 0.9444444444444444,
+    "macro_f1": 0.9440559440559441,
+    "by_category": {
+      "ordinary": {
+        "correct": 9,
+        "total": 9
+      },
+      "mixed": {
+        "correct": 8,
+        "total": 9
+      }
+    },
+    "demo_prediction": "payment"
+  }
+}

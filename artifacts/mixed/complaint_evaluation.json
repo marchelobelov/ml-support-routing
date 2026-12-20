@@ -1,0 +1,218 @@
+{
+  "variant": "complaint",
+  "seed": 42,
+  "git_commit": "508c2f948bf9aaf79f1e05a7e1e1ca5c16b95fe9",
+  "python": "3.12.7",
+  "sklearn": "1.6.1",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "code_sha256": {
+    "model.py": "8762582a21a16f39781aa96a2a4ab1a810c94be3d865319b0491378fefc66e94",
+    "pipeline.py": "83af972484bdc4dbf1a8ed1ed184c280728c5a49272e7f1db80f004b1a0fe16b"
+  },
+  "train_sha256": "53cfbdc1b381bf03d3a8dfb63bc2db1935cfc26fbcaea5303f2b660359a24496",
+  "eval_name": "mixed_cases.jsonl",
+  "eval_sha256": "6244c5bc9de63cde1cbf1bad989337c07f45a2d30deaa997c65e65e9e9b4eb52",
+  "model_sha256": "ce2de71fc258d107e3f6d3828cf5d437036598969bcf4629109c63b0410c6638",
+  "accuracy": 0.9444444444444444,
+  "macro_f1": 0.9440559440559441,
+  "invalid_passed": true,
+  "labels": [
+    "delivery",
+    "payment",
+    "return"
+  ],
+  "confusion_matrix": [
+    [
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      1,
+      5
+    ]
+  ],
+  "by_category": {
+    "ordinary": {
+      "correct": 9,
+      "total": 9
+    },
+    "mixed": {
+      "correct": 8,
+      "total": 9
+    }
+  },
+  "cases": [
+    {
+      "id": "o-delivery-1",
+      "text": "Подскажите, когда курьер будет у подъезда",
+      "expected": "delivery",
+      "category": "ordinary",
+      "actual": "delivery",
+      "correct": true
+    },
+    {
+      "id": "o-delivery-2",
+      "text": "Можно ли переслать посылку в другой пункт выдачи?",
+      "expected": "delivery",
+      "category": "ordinary",
+      "actual": "delivery",
+      "correct": true
+    },
+    {
+      "id": "o-delivery-3",
+      "text": "Курьер написал, что будет утром, но уже вечер и он ещё не доехал",
+      "expected": "delivery",
+      "category": "ordinary",
+      "actual": "delivery",
+      "correct": true
+    },
+    {
+      "id": "o-payment-1",
+      "text": "Банк подтвердил платёж, где взять чек?",
+      "expected": "payment",
+      "category": "ordinary",
+      "actual": "payment",
+      "correct": true
+    },
+    {
+      "id": "o-payment-2",
+      "text": "Оплата не проходит, приложение снова отклонило банковскую карту",
+      "expected": "payment",
+      "category": "ordinary",
+      "actual": "payment",
+      "correct": true
+    },
+    {
+      "id": "o-payment-3",
+      "text": "За покупку сняли с карты больше денег, чем указали в чеке",
+      "expected": "payment",
+      "category": "ordinary",
+      "actual": "payment",
+      "correct": true
+    },
+    {
+      "id": "o-return-1",
+      "text": "Получил сумку с дефектом и хочу оформить возврат",
+      "expected": "return",
+      "category": "ordinary",
+      "actual": "return",
+      "correct": true
+    },
+    {
+      "id": "o-return-2",
+      "text": "Куда сдать ботинки для обмена на другой размер?",
+      "expected": "return",
+      "category": "ordinary",
+      "actual": "return",
+      "correct": true
+    },
+    {
+      "id": "o-return-3",
+      "text": "Деньги за возвращённый чайник пока не поступили",
+      "expected": "return",
+      "category": "ordinary",
+      "actual": "return",
+      "correct": true
+    },
+    {
+      "id": "m-delivery-1",
+      "text": "Оплата по карте прошла, но курьер до меня не доехал. Когда его ждать?",
+      "expected": "delivery",
+      "category": "mixed",
+      "actual": "delivery",
+      "correct": true
+    },
+    {
+      "id": "m-delivery-2",
+      "text": "Возврат старой покупки уже оформили, однако новый заказ не появился в пункте выдачи",
+      "expected": "delivery",
+      "category": "mixed",
+      "actual": "delivery",
+      "correct": true
+    },
+    {
+      "id": "m-delivery-3",
+      "text": "Перенесите доставку посылки на завтра, но чек оставьте в заказе, он мне нужен для отчёта",
+      "expected": "delivery",
+      "category": "mixed",
+      "actual": "delivery",
+      "correct": true
+    },
+    {
+      "id": "m-payment-1",
+      "text": "С получением посылки всё нормально, однако в чеке за заказ неверная сумма",
+      "expected": "payment",
+      "category": "mixed",
+      "actual": "payment",
+      "correct": true
+    },
+    {
+      "id": "m-payment-2",
+      "text": "С заявлением на возврат предыдущей покупки разобрались, но за новый заказ с карты списали деньги два раза",
+      "expected": "payment",
+      "category": "mixed",
+      "actual": "payment",
+      "correct": true
+    },
+    {
+      "id": "m-payment-3",
+      "text": "Курьер сейчас у двери, но перевод за покупку отклонён банком. Как заплатить?",
+      "expected": "payment",
+      "category": "mixed",
+      "actual": "payment",
+      "correct": true
+    },
+    {
+      "id": "m-return-1",
+      "text": "Доставка прошла вовремя, но приехал сломанный чайник. Как его вернуть?",
+      "expected": "return",
+      "category": "mixed",
+      "actual": "return",
+      "correct": true
+    },
+    {
+      "id": "m-return-2",
+      "text": "Чек и оплата в порядке, однако размер не подошёл и мне нужен обмен",
+      "expected": "return",
+      "category": "mixed",
+      "actual": "return",
+      "correct": true
+    },
+    {
+      "id": "m-return-3",
+      "text": "Хочу обменять бракованный товар, но перевод и чек могу показать при необходимости",
+      "expected": "return",
+      "category": "mixed",
+      "actual": "payment",
+      "correct": false
+    },
+    {
+      "id": "invalid-blank",
+      "text": "   ",
+      "expected": "invalid",
+      "category": "invalid",
+      "actual": "invalid",
+      "correct": true
+    },
+    {
+      "id": "invalid-number",
+      "text": 51,
+      "expected": "invalid",
+      "category": "invalid",
+      "actual": "invalid",
+      "correct": true
+    }
+  ],
+  "run_id": "c01d8c8d681046449a1e8c89de8fe657"
+}

@@ -1,0 +1,28 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - run: python pipeline.py run --variant complaint
+      - name: Check the container
+        run: |
+          release=$(find .state/releases -mindepth 1 -maxdepth 1 -type d)
+          docker build -t support-routing:ci .
+          container=$(docker run -d -p 127.0.0.1:8000:8000 \
+            --mount "type=bind,source=$PWD/$release,target=/model,readonly" support-routing:ci)
+          trap 'docker logs "$container"; docker stop "$container"' EXIT
+          curl -fsS --retry 5 --retry-all-errors http://127.0.0.1:8000/health
+          curl -fsS http://127.0.0.1:8000/predict -H 'Content-Type: application/json' \
+            -d '{"text":"Курьер доставил вчера заказ, но я увидел что деньги списались дважды!"}' |
+            python -c 'import json, sys; assert json.load(sys.stdin)["category"] == "payment"'

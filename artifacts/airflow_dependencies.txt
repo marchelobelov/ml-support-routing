@@ -1,0 +1,4 @@
+<Task(_PythonDecoratedOperator): prepare>
+    <Task(_PythonDecoratedOperator): evaluate>
+        <Task(_PythonDecoratedOperator): validate>
+            <Task(_PythonDecoratedOperator): publish>

@@ -1,0 +1,20 @@
+{"id":"o-delivery-1","text":"Подскажите, когда курьер будет у подъезда","expected":"delivery","category":"ordinary"}
+{"id":"o-delivery-2","text":"Можно ли переслать посылку в другой пункт выдачи?","expected":"delivery","category":"ordinary"}
+{"id":"o-delivery-3","text":"Курьер написал, что будет утром, но уже вечер и он ещё не доехал","expected":"delivery","category":"ordinary"}
+{"id":"o-payment-1","text":"Банк подтвердил платёж, где взять чек?","expected":"payment","category":"ordinary"}
+{"id":"o-payment-2","text":"Оплата не проходит, приложение снова отклонило банковскую карту","expected":"payment","category":"ordinary"}
+{"id":"o-payment-3","text":"За покупку сняли с карты больше денег, чем указали в чеке","expected":"payment","category":"ordinary"}
+{"id":"o-return-1","text":"Получил сумку с дефектом и хочу оформить возврат","expected":"return","category":"ordinary"}
+{"id":"o-return-2","text":"Куда сдать ботинки для обмена на другой размер?","expected":"return","category":"ordinary"}
+{"id":"o-return-3","text":"Деньги за возвращённый чайник пока не поступили","expected":"return","category":"ordinary"}
+{"id":"m-delivery-1","text":"Оплата по карте прошла, но курьер до меня не доехал. Когда его ждать?","expected":"delivery","category":"mixed"}
+{"id":"m-delivery-2","text":"Возврат старой покупки уже оформили, однако новый заказ не появился в пункте выдачи","expected":"delivery","category":"mixed"}
+{"id":"m-delivery-3","text":"Перенесите доставку посылки на завтра, но чек оставьте в заказе, он мне нужен для отчёта","expected":"delivery","category":"mixed"}
+{"id":"m-payment-1","text":"С получением посылки всё нормально, однако в чеке за заказ неверная сумма","expected":"payment","category":"mixed"}
+{"id":"m-payment-2","text":"С заявлением на возврат предыдущей покупки разобрались, но за новый заказ с карты списали деньги два раза","expected":"payment","category":"mixed"}
+{"id":"m-payment-3","text":"Курьер сейчас у двери, но перевод за покупку отклонён банком. Как заплатить?","expected":"payment","category":"mixed"}
+{"id":"m-return-1","text":"Доставка прошла вовремя, но приехал сломанный чайник. Как его вернуть?","expected":"return","category":"mixed"}
+{"id":"m-return-2","text":"Чек и оплата в порядке, однако размер не подошёл и мне нужен обмен","expected":"return","category":"mixed"}
+{"id":"m-return-3","text":"Хочу обменять бракованный товар, но перевод и чек могу показать при необходимости","expected":"return","category":"mixed"}
+{"id":"invalid-blank","text":"   ","expected":"invalid","category":"invalid"}
+{"id":"invalid-number","text":51,"expected":"invalid","category":"invalid"}

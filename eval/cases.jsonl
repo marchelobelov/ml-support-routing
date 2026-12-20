@@ -1,0 +1,20 @@
+{"id":"d01","text":"Доставка задержалась до вечера, когда будет курьер?","expected":"delivery","category":"ordinary"}
+{"id":"d02","text":"Отправление потерялось после сортировки","expected":"delivery","category":"ordinary"}
+{"id":"d03","text":"Могу изменить адрес, пока посылку везут?","expected":"delivery","category":"ordinary"}
+{"id":"d04","text":"Деньги уже отдал, а заказ так и не привезли","expected":"delivery","category":"boundary"}
+{"id":"d05","text":"Закрыли постамат, куда ехать за покупкой?","expected":"delivery","category":"ordinary"}
+{"id":"d06","text":"Не поступил код для открытия ячейки","expected":"delivery","category":"boundary"}
+{"id":"p01","text":"При оплате с карты произошло двойное списание","expected":"payment","category":"ordinary"}
+{"id":"p02","text":"В приложении платёж не обработался","expected":"payment","category":"ordinary"}
+{"id":"p03","text":"Мне нужен чек за оплаченную покупку","expected":"payment","category":"ordinary"}
+{"id":"p04","text":"Доставка завтра, могу расплатиться наличными?","expected":"payment","category":"boundary"}
+{"id":"p05","text":"В заказе одна цена, а списали больше","expected":"payment","category":"ordinary"}
+{"id":"p06","text":"Здравствуйте, не пришёл фискальный документ","expected":"payment","category":"boundary"}
+{"id":"r01","text":"Как вернуть полученную покупку с дефектом?","expected":"return","category":"ordinary"}
+{"id":"r02","text":"Подскажите, как обменять куртку, не подошёл размер","expected":"return","category":"ordinary"}
+{"id":"r03","text":"Возврат уже оформлен, когда зачислят деньги?","expected":"return","category":"ordinary"}
+{"id":"r04","text":"Курьер привёз заказ, но вещь с браком, заберите её","expected":"return","category":"boundary"}
+{"id":"r05","text":"Принесла вещь обратно, статус возврата не меняется","expected":"return","category":"ordinary"}
+{"id":"r06","text":"У наушников трещина на корпусе, обнаружил дома","expected":"return","category":"boundary"}
+{"id":"i01","text":"   ","expected":"invalid","category":"invalid"}
+{"id":"i02","text":123,"expected":"invalid","category":"invalid"}

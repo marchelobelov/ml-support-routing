@@ -1,0 +1,40 @@
+{
+  "baseline": {
+    "version": "baseline-41a6ebecab834a35893fe8c9bb4ca251",
+    "variant": "baseline",
+    "model_sha256": "9a7961f06dd230fd74d52132cb3129bc9b37b3dfa621acee5265e335616be4f3",
+    "git_commit": "a0f82bfaece35f3888e7eacb6cd17a39af2d5c44",
+    "train_sha256": "53cfbdc1b381bf03d3a8dfb63bc2db1935cfc26fbcaea5303f2b660359a24496",
+    "eval_sha256": "ec1415eb2b791542aadb1bd01a06977ccd4e4d936dd5f011cda04e9791d1177d",
+    "run_id": "41a6ebecab834a35893fe8c9bb4ca251",
+    "registry_version": 3,
+    "experiment": "support-routing",
+    "registry": "support-router",
+    "accuracy": 0.7222222222222222,
+    "macro_f1": 0.7303807303807304,
+    "run_status": "FINISHED",
+    "run_artifacts": [
+      "evaluation.json"
+    ],
+    "registry_inference": "payment"
+  },
+  "candidate": {
+    "version": "candidate-ba2ebefcc982471d86c55608cd72217b",
+    "variant": "candidate",
+    "model_sha256": "41d4ad6e73d4379704b0662a7c0fd954add5273846223ed1fed1a7706a652446",
+    "git_commit": "a0f82bfaece35f3888e7eacb6cd17a39af2d5c44",
+    "train_sha256": "53cfbdc1b381bf03d3a8dfb63bc2db1935cfc26fbcaea5303f2b660359a24496",
+    "eval_sha256": "ec1415eb2b791542aadb1bd01a06977ccd4e4d936dd5f011cda04e9791d1177d",
+    "run_id": "ba2ebefcc982471d86c55608cd72217b",
+    "registry_version": 4,
+    "experiment": "support-routing",
+    "registry": "support-router",
+    "accuracy": 0.8333333333333334,
+    "macro_f1": 0.8363636363636364,
+    "run_status": "FINISHED",
+    "run_artifacts": [
+      "evaluation.json"
+    ],
+    "registry_inference": "payment"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "variant": "baseline",
+  "seed": 42,
+  "git_commit": "a0f82bfaece35f3888e7eacb6cd17a39af2d5c44",
+  "python": "3.12.7",
+  "sklearn": "1.6.1",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "code_sha256": {
+    "model.py": "844bb6906b24775af442a2d861eaac666f5b41c143c8d05a888070d1f6a6ab63",
+    "pipeline.py": "f7c49ea1982df6e187e93c24124f9582d6766269dfed9f0472d4155f7f67a795"
+  },
+  "train_sha256": "53cfbdc1b381bf03d3a8dfb63bc2db1935cfc26fbcaea5303f2b660359a24496",
+  "eval_sha256": "ec1415eb2b791542aadb1bd01a06977ccd4e4d936dd5f011cda04e9791d1177d",
+  "model_sha256": "9a7961f06dd230fd74d52132cb3129bc9b37b3dfa621acee5265e335616be4f3",
+  "accuracy": 0.7222222222222222,
+  "macro_f1": 0.7303807303807304,
+  "invalid_passed": true,
+  "labels": [
+    "delivery",
+    "payment",
+    "return"
+  ],
+  "confusion_matrix": [
+    [
+      4,
+      0,
+      2
+    ],
+    [
+      1,
+      5,
+      0
+    ],
+    [
+      2,
+      0,
+      4
+    ]
+  ],
+  "cases": [
+    {
+      "id": "d01",
+      "text": "Доставка задержалась до вечера, когда будет курьер?",
+      "expected": "delivery",
+      "category": "ordinary",
+      "actual": "delivery",
+      "correct": true
+    },
+    {
+      "id": "d02",
+      "text": "Отправление потерялось после сортировки",
+      "expected": "delivery",
+      "category": "ordinary",
+      "actual": "return",
+      "correct": false
+    },
+    {
+      "id": "d03",
+      "text": "Могу изменить адрес, пока посылку везут?",
+      "expected": "delivery",
+      "category": "ordinary",
+      "actual": "delivery",
+      "correct": true
+    },
+    {
+      "id": "d04",
+      "text": "Деньги уже отдал, а заказ так и не привезли",
+      "expected": "delivery",
+      "category": "boundary",
+      "actual": "delivery",
+      "correct": true
+    },
+    {
+      "id": "d05",
+      "text": "Закрыли постамат, куда ехать за покупкой?",
+      "expected": "delivery",
+      "category": "ordinary",
+      "actual": "return",
+      "correct": false
+    },
+    {
+      "id": "d06",
+      "text": "Не поступил код для открытия ячейки",
+      "expected": "delivery",
+      "category": "boundary",
+      "actual": "delivery",
+      "correct": true
+    },
+    {
+      "id": "p01",
+      "text": "При оплате с карты произошло двойное списание",
+      "expected": "payment",
+      "category": "ordinary",
+      "actual": "payment",
+      "correct": true
+    },
+    {
+      "id": "p02",
+      "text": "В приложении платёж не обработался",
+      "expected": "payment",
+      "category": "ordinary",
+      "actual": "payment",
+      "correct": true
+    },
+    {
+      "id": "p03",
+      "text": "Мне нужен чек за оплаченную покупку",
+      "expected": "payment",
+      "category": "ordinary",
+      "actual": "payment",
+      "correct": true
+    },
+    {
+      "id": "p04",
+      "text": "Доставка завтра, могу расплатиться наличными?",
+      "expected": "payment",
+      "category": "boundary",
+      "actual": "delivery",
+      "correct": false
+    },
+    {
+      "id": "p05",
+      "text": "В заказе одна цена, а списали больше",
+      "expected": "payment",
+      "category": "ordinary",
+      "actual": "payment",
+      "correct": true
+    },
+    {
+      "id": "p06",
+      "text": "Здравствуйте, не пришёл фискальный документ",
+      "expected": "payment",
+      "category": "boundary",
+      "actual": "payment",
+      "correct": true
+    },
+    {
+      "id": "r01",
+      "text": "Как вернуть полученную покупку с дефектом?",
+      "expected": "return",
+      "category": "ordinary",
+      "actual": "return",
+      "correct": true
+    },
+    {
+      "id": "r02",
+      "text": "Подскажите, как обменять куртку, не подошёл размер",
+      "expected": "return",
+      "category": "ordinary",
+      "actual": "return",
+      "correct": true
+    },
+    {
+      "id": "r03",
+      "text": "Возврат уже оформлен, когда зачислят деньги?",
+      "expected": "return",
+      "category": "ordinary",
+      "actual": "delivery",
+      "correct": false
+    },
+    {
+      "id": "r04",
+      "text": "Курьер привёз заказ, но вещь с браком, заберите её",
+      "expected": "return",
+      "category": "boundary",
+      "actual": "delivery",
+      "correct": false
+    },
+    {
+      "id": "r05",
+      "text": "Принесла вещь обратно, статус возврата не меняется",
+      "expected": "return",
+      "category": "ordinary",
+      "actual": "return",
+      "correct": true
+    },
+    {
+      "id": "r06",
+      "text": "У наушников трещина на корпусе, обнаружил дома",
+      "expected": "return",
+      "category": "boundary",
+      "actual": "return",
+      "correct": true
+    },
+    {
+      "id": "i01",
+      "text": "   ",
+      "expected": "invalid",
+      "category": "invalid",
+      "actual": "invalid",
+      "correct": true
+    },
+    {
+      "id": "i02",
+      "text": 123,
+      "expected": "invalid",
+      "category": "invalid",
+      "actual": "invalid",
+      "correct": true
+    }
+  ],
+  "run_id": "41a6ebecab834a35893fe8c9bb4ca251"
+}
